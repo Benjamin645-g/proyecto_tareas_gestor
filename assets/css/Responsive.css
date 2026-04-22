@@ -1,0 +1,18 @@
+@media (max-width: 480px) {
+  #tablero-kanban {
+    flex-direction: column;
+    gap: var(--espacio-sm);
+  }
+}
+
+@media (max-width: 768px) {
+  #tablero-kanban {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 1024px) {
+  #tablero-kanban {
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,126 @@
+/* colores, tipografía y espaciado */
+:root {
+  --color-primario: #2563eb;
+  --color-secundario: #7c3aed;
+  --color-terciario: #10b981;
+
+  --color-pendiente: #3b82f6;
+  --color-progreso: #f59e0b;
+  --color-completado: #10b981;
+
+  --fuente-principal: 'Segoe UI', system-ui, sans-serif;
+  --tamano-base: 16px;
+
+  --espacio-xs: 0.5rem;
+  --espacio-sm: 1rem;
+  --espacio-md: 1.5rem;
+  --espacio-lg: 2rem;
+}
+/* formulario para agregar tareas */
+#formulario-tareas form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+  font-family: var(--fuente-principal);
+}
+
+#formulario-tareas input,
+#formulario-tareas textarea,
+#formulario-tareas select {
+  padding: var(--espacio-xs);
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#formulario-tareas button {
+  background: var(--color-primario);
+  color: white;
+  padding: var(--espacio-sm);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#formulario-tareas button:hover {
+  background: #1e40af;
+}
+/* tablero kanban */
+#tablero-kanban {
+  display: flex;
+  justify-content: space-around;
+  gap: var(--espacio-md);
+  margin: var(--espacio-lg) 0;
+}
+/* columna del tablero */
+.columna {
+  flex: 1;
+  min-height: 300px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: var(--espacio-sm);
+  background: #f9f9f9;
+}
+/* Colores de borde según estado */
+#pendientes { border-color: var(--color-pendiente); }
+#en-progreso { border-color: var(--color-progreso); }
+#completadas { border-color: var(--color-completado); }
+
+.columna h3 {
+  text-align: center;
+  margin-bottom: var(--espacio-sm);
+}
+/* estilo de cada tarea */
+.tarea {
+  background: #e0f2fe;
+  margin: var(--espacio-xs) 0;
+  padding: var(--espacio-sm);
+  border-radius: 5px;
+}
+
+.tarea:hover {
+  background: #bae6fd; 
+}
+/* botones dentro de las tareas */
+.tarea button {
+  background: var(--color-secundario);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: var(--espacio-xs);
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.tarea button:hover {
+  background: #5b21b6; 
+}
+/* colores de fondo segun la columna */
+#pendientes .tarea { background: #e0f2fe; }    
+#en-progreso .tarea { background: #fef3c7; }   
+#completadas .tarea { background: #d1fae5; }  
+
+/* logo en el header */
+header img {
+  width: 80px;   
+  height: auto;  
+}
+/* contenedor para centrar y ordenar */
+.contenedor {
+  max-width: 1200px;   
+  margin: 0 auto;      
+  padding: var(--espacio-md); 
+  background-color: #f9fafb;
+  border-radius: 8px;  
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+}
+/* fuente personalizada roboto slab */
+@font-face {
+  font-family: 'Roboto Slab';
+  src: url('../fonts/RobotoSlab-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; 
+  font-style: normal;
+}
+/* usar la fuente en toda la pagina */
+body {
+  font-family: 'Roboto Slab', var(--fuente-principal);
+}
